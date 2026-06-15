@@ -33,9 +33,6 @@ uploads/
 backend/uploads/
 
 # Environment files
-.env
-.env.local
-.env.*.local
 
 # IDEs and editors
 .vscode/
