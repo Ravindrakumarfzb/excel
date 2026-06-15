@@ -1,0 +1,156 @@
+@import 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css';
+
+body {
+    padding: 20px
+}
+
+/* Auth card styling for login/register */
+.auth-card {
+    max-width: 420px;
+    width: 100%;
+    padding: 0;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.auth-card .card-body {
+    padding: 1.5rem
+}
+
+@media (max-width: 576px) {
+    body {
+        padding: 12px
+    }
+
+    .auth-card {
+        margin: 0 12px
+    }
+}
+
+/* Background for auth pages (SVG gradient) */
+.auth-bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.18)), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><defs><linearGradient id='g' x1='0' x2='1'><stop offset='0' stop-color='%2300b4db'/><stop offset='1' stop-color='%23005bea'/></linearGradient></defs><rect width='100%25' height='100%25' fill='url(%23g)'/></svg>");
+    background-size: cover;
+    background-position: center;
+}
+
+.auth-bg .auth-card {
+    background: rgba(255, 255, 255, 0.96);
+}
+
+/* File upload layout */
+.file-upload-container {
+    gap: 0.5rem
+}
+
+.file-upload-input {
+    flex: 1;
+    min-width: 0
+}
+
+.file-upload-container .icon-btn {
+    flex: 0 0 90px
+}
+
+.file-upload-container .text-truncate {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap
+}
+
+/* Icon-only buttons used in tables and headers */
+.icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center
+}
+
+.icon-btn svg {
+    display: block
+}
+
+/* Dashboard styles */
+.dashboard-container {
+    max-width: 1100px;
+    margin: 0 auto
+}
+
+.dashboard-header {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    padding-bottom: 12px
+}
+
+.dashboard-header h2 {
+    font-weight: 600
+}
+
+.upload-card .card-body {
+    padding: 1rem
+}
+
+.file-card .card-body {
+    padding: 1rem
+}
+
+.stats-card {
+    margin-top: 12px
+}
+
+.stats-grid {
+    display: flex;
+    gap: 12px
+}
+
+.stat-item {
+    flex: 1;
+    background: linear-gradient(90deg, #f8f9fa, #ffffff);
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center
+}
+
+.stat-value {
+    font-size: 1.25rem;
+    font-weight: 600
+}
+
+.stat-label {
+    color: #6c757d;
+    font-size: 0.85rem
+}
+
+.user-name {
+    font-weight: 600
+}
+
+/* Toasts */
+.toast-container {
+    position: fixed;
+    top: 18px;
+    right: 18px;
+    z-index: 1050;
+    display: flex;
+    flex-direction: column;
+    gap: 8px
+}
+
+.toast-item {
+    background: #fff;
+    padding: 10px 14px;
+    border-radius: 6px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+    min-width: 180px
+}
+
+.toast-info {
+    border-left: 4px solid #0d6efd
+}
+
+.toast-success {
+    border-left: 4px solid #198754
+}
+
+.toast-error {
+    border-left: 4px solid #dc3545
+}
