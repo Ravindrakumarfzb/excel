@@ -5,6 +5,7 @@ import Login from './pages/Login'
 import Dashboard from './pages/Dashboard'
 import ProtectedRoute from './components/ProtectedRoute'
 import { AuthContext } from './context/AuthContext'
+import TransactionsView from './pages/TransactionsView'
 
 export default function App() {
     const { user, initialized } = useContext(AuthContext)
@@ -20,6 +21,7 @@ export default function App() {
                 <Route path="/register" element={<Register />} />
                 <Route path="/login" element={<Login />} />
                 <Route path="/dashboard" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />
+                <Route path="/files/:fileId/view" element={<ProtectedRoute><TransactionsView /></ProtectedRoute>} />
             </Routes>
         </div>
     )

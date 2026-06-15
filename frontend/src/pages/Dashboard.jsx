@@ -4,6 +4,7 @@ import { ToastContext } from '../context/ToastContext'
 import FileUpload from '../components/FileUpload'
 import FileTable from '../components/FileTable'
 import api from '../api/axios'
+import TransactionsList from '../components/TransactionsList'
 
 export default function Dashboard() {
     const { user, logout } = useContext(AuthContext)
@@ -13,6 +14,7 @@ export default function Dashboard() {
     const [page, setPage] = useState(1)
     const [limit] = useState(10)
     const [total, setTotal] = useState(0)
+    const [dataVersion, setDataVersion] = useState(0)
     const replaceInputRef = useRef(null)
     const [replaceId, setReplaceId] = useState(null)
 
@@ -92,7 +94,7 @@ export default function Dashboard() {
                         <div className="card-body">
                             <h5 className="card-title">Upload</h5>
                             <p className="text-muted small">Add a new Excel file (.xls, .xlsx). Duplicates are blocked.</p>
-                            <FileUpload onUploaded={fetchFiles} />
+                            <FileUpload onUploaded={() => { fetchFiles(1); setDataVersion(v => v + 1) }} />
                         </div>
                     </div>
 
@@ -127,6 +129,7 @@ export default function Dashboard() {
                             </div>
                         </div>
                     </div>
+                    <TransactionsList refreshKey={dataVersion} />
                 </div>
             </div>
 

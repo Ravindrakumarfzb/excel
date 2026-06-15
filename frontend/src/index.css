@@ -4,6 +4,63 @@ body {
     padding: 20px
 }
 
+/* Premium dashboard tweaks */
+.dashboard-header {
+    background: linear-gradient(90deg, rgba(0, 123, 255, 0.06), rgba(13, 110, 253, 0.03));
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(18, 38, 63, 0.06);
+}
+
+.file-card .card-body,
+.upload-card .card-body,
+.stats-card .card-body {
+    padding: 1.25rem;
+}
+
+.table thead th {
+    border-bottom: 2px solid rgba(0, 0, 0, 0.06);
+    font-weight: 600;
+}
+
+.table tbody tr:hover {
+    background: rgba(13, 110, 253, 0.03);
+}
+
+.badge.bg-warning.text-dark {
+    background: linear-gradient(90deg, #ffd54a, #ffca28);
+    color: #111;
+}
+
+.badge.bg-success {
+    background: linear-gradient(90deg, #4ade80, #16a34a);
+}
+
+/* Blocking overlay while uploading/processing */
+.blocking-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.blocking-overlay .overlay-content { text-align: center; }
+
+/* key-value grid for file view */
+.kv-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 12px; margin-top: 8px; }
+.kv-row { padding: 8px; border-bottom: 1px solid rgba(0, 0, 0, 0.04); display: contents; }
+.kv-key { font-weight: 600; color: #495057; }
+.kv-val { color: #212529; }
+
+.file-view-modal .list-group-item.active { background: linear-gradient(90deg, #0d6efd, #0b5ed7); color: #fff; }
+
 /* Auth card styling for login/register */
 .auth-card {
     max-width: 420px;

@@ -7,7 +7,10 @@ const fileSchema = new mongoose.Schema({
     filePath: { type: String, required: true },
     fileUrl: { type: String, required: true },
     hash: { type: String, required: true, index: true },
-    uploadedAt: { type: Date, default: Date.now }
+    uploadedAt: { type: Date, default: Date.now },
+    processing: { type: Boolean, default: false },
+    processedCount: { type: Number, default: 0 },
+    columns: { type: [String], default: [] }
 });
 
 module.exports = mongoose.model('File', fileSchema);
